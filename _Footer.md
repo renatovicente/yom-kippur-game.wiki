@@ -1,0 +1,1 @@
+[Repositório](https://github.com/renatovicente/yom-kippur-game) · [README](https://github.com/renatovicente/yom-kippur-game/blob/main/README.md) · [Paper (PDF)](https://github.com/renatovicente/yom-kippur-game/blob/main/paper/paper.pdf)
